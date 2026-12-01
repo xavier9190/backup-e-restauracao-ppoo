@@ -1,0 +1,8 @@
+*.class
+bin/
+out/
+*.ser
+.idea/
+*.iml
+.vscode/
+.DS_Store
